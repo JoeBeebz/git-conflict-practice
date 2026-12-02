@@ -1,1 +1,1 @@
-# Merge conflict notes by Joe
+# Notes on resolving merge conflicts by Joe
