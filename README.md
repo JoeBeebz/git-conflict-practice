@@ -1,1 +1,1 @@
-# Written by Joe and Seth
+# Merge conflict notes by Joe
