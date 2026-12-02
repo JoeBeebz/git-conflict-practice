@@ -1,1 +1,1 @@
-# Merge conflict practice notes by Joe and Seth
+# Merge conflict practice and resolution notes by Joe and Seth
