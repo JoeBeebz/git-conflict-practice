@@ -1,1 +1,1 @@
-# Notes on resolving merge conflicts by Joe
+# Merge conflict practice and resolution notes by Joe and Seth
